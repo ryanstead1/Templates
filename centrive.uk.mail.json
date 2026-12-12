@@ -19,6 +19,13 @@
       "ttl": 3600
     },
     {
+      "type": "MX",
+      "host": "@",
+      "pointsTo": "mx2.centrive.uk",
+      "priority": 10,
+      "ttl": 3600
+    },
+    {
       "type": "SPFM",
       "host": "@",
       "spfRules": "include:spf.centrive.uk",
